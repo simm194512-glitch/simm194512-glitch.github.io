@@ -1,0 +1,7 @@
+body{margin:0;background:#17142e;color:#ece8ff;font:17px/1.6 system-ui,-apple-system,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:20px;padding:16px 24px;background:#221d45}
+main{max-width:700px;margin:0 auto;padding:24px 24px 64px}
+a{color:#ffd66b}h1{line-height:1.2}h2{margin-top:2em}.muted{color:#b9b2dd}
+img.icon{width:112px;height:112px;border-radius:24px;image-rendering:pixelated}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #4a4285;padding:8px;text-align:left;vertical-align:top}
+hr{border:0;border-top:2px solid #4a4285;margin:48px 0}
